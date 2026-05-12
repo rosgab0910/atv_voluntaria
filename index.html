@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mãos que Alimentam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <nav aria-label="Navegação principal">
+            <h1>Mãos que Alimentam</h1>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projeto">Projeto</a></li>
+                <li><a href="#formulario">Participar</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <span class="eyebrow">Projeto de voluntariado</span>
+            <h2>Faça parte dessa corrente do bem</h2>
+            <p>Ajude famílias da comunidade escolar através de solidariedade, educação e ação coletiva.</p>
+            <a href="#formulario" class="btn">Quero ser voluntário</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="ano-voluntariado" aria-labelledby="ano-voluntariado-title">
+            <h2 id="ano-voluntariado-title">Ano do Voluntariado</h2>
+            <p>
+                O voluntariado transforma a sociedade por meio de ações concretas.
+                Em 2026, damos ainda mais força a iniciativas que combatem a fome, apoiam a comunidade escolar
+                e promovem sustentabilidade.
+            </p>
+            <ul class="stats-list">
+                <li>Engajamento local com foco em comunidades escolares.</li>
+                <li>Doações acompanhadas até a entrega final.</li>
+                <li>Resultados mensuráveis em educação e nutrição.</li>
+            </ul>
+        </section>
+
+        <section class="impacto" aria-labelledby="impacto-title">
+            <h2 id="impacto-title">Impacto do projeto</h2>
+            <div class="impact-grid">
+                <article class="impact-card">
+                    <strong>+120</strong>
+                    <p>Alimentos arrecadados</p>
+                </article>
+                <article class="impact-card">
+                    <strong>+60</strong>
+                    <p>Famílias atendidas</p>
+                </article>
+                <article class="impact-card">
+                    <strong>+15</strong>
+                    <p>Voluntários mobilizados</p>
+                </article>
+            </div>
+            <p>O projeto Mãos que Alimentam prioriza transparência, inclusão e apoio sustentável para a comunidade escolar.</p>
+        </section>
+
+        <section id="sobre" class="sobre" aria-labelledby="sobre-title">
+            <h2 id="sobre-title">Sobre a causa</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Problema social</h3>
+                    <p>Famílias enfrentam dificuldades para garantir alimentação básica. A solidariedade reduz esse impacto.</p>
+                </article>
+                <article class="card">
+                    <h3>Quem será ajudado</h3>
+                    <p>Famílias da comunidade escolar em situação de vulnerabilidade social recebem apoio direto.</p>
+                </article>
+                <article class="card">
+                    <h3>Objetivo</h3>
+                    <p>Arrecadar alimentos e montar cestas básicas para quem mais precisa, com dignidade e respeito.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projeto" class="projeto" aria-labelledby="projeto-title">
+            <h2 id="projeto-title">Projeto Concreto</h2>
+            <div class="info-projeto">
+                <p><strong>Nome do projeto:</strong> Mãos que Alimentam</p>
+                <p><strong>Local:</strong> Escola Paulo de Tarso</p>
+                <p><strong>Data:</strong> Sábado - 9h às 14h</p>
+                <p><strong>Atividades:</strong> arrecadação de alimentos, organização de cestas básicas e divulgação da campanha.</p>
+            </div>
+            <div class="contador">
+                <h3>Voluntários inscritos</h3>
+                <span id="contador">0</span>
+            </div>
+        </section>
+
+        <section class="como-ajudar" aria-labelledby="como-ajudar-title">
+            <h2 id="como-ajudar-title">Como você pode ajudar</h2>
+            <div class="how-grid">
+                <article class="how-card">
+                    <h3>1. Contribua com alimentos</h3>
+                    <p>Traga alimentos não perecíveis ou produtos de higiene pessoal para a escola.</p>
+                </article>
+                <article class="how-card">
+                    <h3>2. Participe da organização</h3>
+                    <p>Ajude a montar as cestas básicas e a preparar a distribuição local.</p>
+                </article>
+                <article class="how-card">
+                    <h3>3. Divulgue a ação</h3>
+                    <p>Compartilhe o projeto com amigos, familiares e redes sociais.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="formulario" class="formulario" aria-labelledby="formulario-title">
+            <h2 id="formulario-title">Inscreva-se como voluntário</h2>
+            <form id="voluntarioForm">
+                <input type="text" id="nome" placeholder="Seu nome" required>
+                <input type="number" id="idade" placeholder="Sua idade" required>
+                <input type="email" id="email" placeholder="Seu e-mail" required>
+                <input type="text" id="alimento" placeholder="Alimento que deseja doar" required>
+                <button type="submit">Participar</button>
+            </form>
+            <p id="mensagem"></p>
+        </section>
+
+        <section class="desenvolvedor" aria-labelledby="desenvolvedor-title">
+            <h2 id="desenvolvedor-title">Desenvolvedor do site</h2>
+            <p><strong>Aluno:</strong> Gabriel Oliveira Rosa</p>
+            <p><strong>Tecnologias utilizadas:</strong> HTML, CSS e JavaScript</p>
+            <p>Site responsivo, acessível e projetado para apresentar impacto social com clareza.</p>
+            <p><strong>Destaques:</strong> protótipo mobile-ready, navegação simples e foco em doações reais.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Projeto de Voluntariado - Escola Paulo de Tarso</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
