@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Logo da Escola Paulo de Tarso</title>
+  <desc id="logoDesc">Logo estilizado com formas geométricas em azul e laranja e o nome Paulo de Tarso Colégio.</desc>
+  <rect width="600" height="360" fill="#ffffff" rx="32" />
+  <path d="M180 56 L260 36 L340 90 L280 176 L192 160 Z" fill="#002f7f" />
+  <path d="M328 136 L468 104 L420 184 L336 216 L272 182 Z" fill="#cf782f" />
+  <path d="M100 290 C190 380 410 380 500 290" fill="none" stroke="#cf782f" stroke-width="16" />
+  <text x="300" y="226" text-anchor="middle" fill="#002f7f" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="54">PAULO</text>
+  <text x="300" y="284" text-anchor="middle" fill="#002f7f" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="54">DE TARSO</text>
+  <text x="300" y="320" text-anchor="middle" fill="#1c5d99" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="26">COLÉGIO</text>
+</svg>
