@@ -2,9 +2,11 @@ const form = document.getElementById('voluntarioForm');
 const mensagem = document.getElementById('mensagem');
 const contadorElemento = document.getElementById('contador');
 const STORAGE_KEY = 'voluntarios';
+const INSCRICAO_KEY = 'jaInscrito';
 
 const voluntarios = loadVoluntarios();
 updateContador();
+checkFormularioVisibilidade();
 
 form.addEventListener('submit', event => {
     event.preventDefault();
@@ -23,10 +25,10 @@ form.addEventListener('submit', event => {
     });
 
     salvarVoluntarios(voluntarios);
+    localStorage.setItem(INSCRICAO_KEY, 'true');
     updateContador();
-    exibirMensagem(`Obrigado por participar, ${novoVoluntario.nome}!`, 'success');
-    form.reset();
-    form.querySelector('#nome').focus();
+    mostrarMensagemDeAgradecimento(novoVoluntario.nome);
+    esconderFormulario();
 });
 
 function loadVoluntarios() {
@@ -69,6 +71,25 @@ function validarVoluntario(voluntario) {
     }
 
     return null;
+}
+
+function checkFormularioVisibilidade() {
+    if (localStorage.getItem(INSCRICAO_KEY) === 'true') {
+        esconderFormulario();
+        mostrarMensagemDeAgradecimento();
+    }
+}
+
+function esconderFormulario() {
+    form.style.display = 'none';
+}
+
+function mostrarMensagemDeAgradecimento(nome = '') {
+    const texto = nome
+        ? `Obrigado por participar, ${nome}! Sua inscrição já está registrada.`
+        : 'Você já está inscrito! Obrigado por participar do projeto Mãos que Alimentam.';
+
+    exibirMensagem(texto, 'success');
 }
 
 function updateContador() {
